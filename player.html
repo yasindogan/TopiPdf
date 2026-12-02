@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Topi oynatıcı</title>
+<style>html,body{margin:0;padding:0;background:#000;height:100%;overflow:hidden}#p{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+</head>
+<body>
+<iframe id="p" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<script>
+// TOPİ'nin Dünyası uygulamasının video oynatıcısı. İzleme süresi uygulamaya bildirilir.
+var q = new URLSearchParams(location.search);
+var list = (q.get('list') || '').replace(/[^A-Za-z0-9_-]/g, '');
+var vid = (q.get('v') || '').replace(/[^A-Za-z0-9_-]/g, '');
+var idx = parseInt(q.get('index') || '0', 10) || 0;
+var A = window.Android || { tick: function(){}, playlist: function(){}, error: function(){} };
+var base = 'enablejsapi=1&playsinline=1&rel=0&modestbranding=1&fs=1&origin=' + encodeURIComponent(location.origin);
+var src = list ? 'https://www.youtube.com/embed/videoseries?list=' + list + '&index=' + idx + '&' + base
+               : 'https://www.youtube.com/embed/' + vid + '?' + base;
+document.getElementById('p').src = src;
+var player, fell = false;
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player('p', {
+    events: {
+      onReady: function () { try { var pl = player.getPlaylist(); if (pl) A.playlist(pl.length); } catch (x) {} },
+      onError: function (e) {
+        if (!fell && list && vid) { fell = true; try { player.loadVideoById(vid); } catch (x) {} }
+        A.error(e.data);
+      }
+    }
+  });
+  setInterval(function () {
+    try {
+      if (!player || !player.getPlayerState) return;
+      var d = player.getVideoData() || {};
+      var i = -1; try { i = player.getPlaylistIndex(); } catch (x) {}
+      A.tick(d.video_id || '', d.title || '', player.getCurrentTime() || 0, player.getDuration() || 0, player.getPlaybackRate() || 1, player.getPlayerState(), i);
+    } catch (x) {}
+  }, 1000);
+}
+function pauseV() { try { player.pauseVideo(); } catch (x) {} }
+function playV() { try { player.playVideo(); } catch (x) {} }
+</script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
