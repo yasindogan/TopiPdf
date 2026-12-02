@@ -1,1 +1,94 @@
-[]
+[
+ {
+  "id": "MAT-101",
+  "subject": "MAT",
+  "title": "Sayılar (1. tema tekrar)",
+  "questions": 10,
+  "url": "MAT-101.pdf",
+  "note": "Matematik · 1. Tema: Sayılar · hafta sonu tekrar",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "MAT-201",
+  "subject": "MAT",
+  "title": "Doğrusal ve mutlak değer fonksiyonları",
+  "questions": 10,
+  "url": "MAT-201.pdf",
+  "note": "Matematik · 2. Tema: Nicelikler ve Değişimler"
+ },
+ {
+  "id": "FIZ-101",
+  "subject": "FIZ",
+  "title": "Fizik bilimi ve kariyer keşfi (1. ünite tekrar)",
+  "questions": 10,
+  "url": "FIZ-101.pdf",
+  "note": "Fizik · 1. Ünite: Fizik Bilimi ve Kariyer Keşfi · hafta sonu tekrar",
+  "date": "2026-12-05"
+ },
+ {
+  "id": "FIZ-201",
+  "subject": "FIZ",
+  "title": "Nicelikler, vektörler ve hareket",
+  "questions": 10,
+  "url": "FIZ-201.pdf",
+  "note": "Fizik · 2. Ünite: Kuvvet ve Hareket"
+ },
+ {
+  "id": "KIM-101",
+  "subject": "KIM",
+  "title": "Kimya hayattır, atomdan periyodik tabloya",
+  "questions": 10,
+  "url": "KIM-101.pdf",
+  "note": "Kimya · 1. Tema: Etkileşim"
+ },
+ {
+  "id": "BIO-101",
+  "subject": "BIO",
+  "title": "Yaşam bilimi ve temel bileşenler",
+  "questions": 10,
+  "url": "BIO-101.pdf",
+  "note": "Biyoloji · 1. Tema: Yaşam"
+ },
+ {
+  "id": "BIO-201",
+  "subject": "BIO",
+  "title": "Hücre, madde geçişleri ve sınıflandırma",
+  "questions": 10,
+  "url": "BIO-201.pdf",
+  "note": "Biyoloji · 2. Tema: Organizasyon · sonraki ünite"
+ },
+ {
+  "id": "TAR-101",
+  "subject": "TAR",
+  "title": "Geçmişin inşa sürecinde tarih (1. ünite tekrar)",
+  "questions": 10,
+  "url": "TAR-101.pdf",
+  "note": "Tarih · 1. Ünite: Geçmişin İnşa Sürecinde Tarih · hafta sonu tekrar",
+  "date": "2026-12-06"
+ },
+ {
+  "id": "TAR-201",
+  "subject": "TAR",
+  "title": "Eski Çağ medeniyetleri",
+  "questions": 10,
+  "url": "TAR-201.pdf",
+  "note": "Tarih · 2. Ünite: Eski Çağ Medeniyetleri"
+ },
+ {
+  "id": "COG-101",
+  "subject": "COG",
+  "title": "Coğrafyanın doğası (1. ünite tekrar)",
+  "questions": 10,
+  "url": "COG-101.pdf",
+  "note": "Coğrafya · 1. Ünite: Coğrafyanın Doğası · hafta sonu tekrar",
+  "date": "2026-12-06"
+ },
+ {
+  "id": "COG-201",
+  "subject": "COG",
+  "title": "Haritalar, Türkiye'nin konumu ve mekânsal bilgi teknolojileri",
+  "questions": 10,
+  "url": "COG-201.pdf",
+  "note": "Coğrafya · 2. Ünite: Mekânsal Bilgi Teknolojileri"
+ }
+]
